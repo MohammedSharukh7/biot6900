@@ -14,6 +14,7 @@
 | 5 | Variant interpretation in CYP2C19 | `README_Module5.md` | `CYP2C19_Module5_Report.pdf` |
 | Portfolio 1 | PDAC target package | `README_PD1.md` | `PD1_PDAC_Target_Package.pdf` |
 | 6 | PRS portability on real data | `module6/README.md` | `module6/BIOT6900_Module6_Lab6_Report_MSharukh.pdf` |
+| 12 | Clinical-trial design from my PDAC signature (CPTAC-PDAC survival, ClinicalTrials.gov) | `README_Module12.md` | `PDAC_Module12_TrialDesign.pdf` |
 
 ---
 
