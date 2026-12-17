@@ -9,3 +9,16 @@ data_pdac/
 neo4j_credentials.txt
 Neo4j-*.txt
 portfolio3/_work/
+
+# course-provided materials (not my work)
+BIOT6900_*_Toy*.ipynb
+BIOT6900_*_Starter.ipynb
+BIOT6900_*LabGuide.pdf
+BIOT6900_Module10_Real_Pathology_executed.ipynb
+BIOT6900_Module11_Notebook*.ipynb
+BIOT6900_Module4_Demo_DrugPocket.ipynb
+BIOT6900_Module5_Part2_RealData.ipynb
+BIOT6900_Module9_Notebook2_RealWorkflow.ipynb
+/BIOT6900_Module9_Notebook3_Graded.ipynb
+demo_chimerax.cxc
+demo_pymol.pml
