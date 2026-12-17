@@ -22,3 +22,7 @@ BIOT6900_Module9_Notebook2_RealWorkflow.ipynb
 /BIOT6900_Module9_Notebook3_Graded.ipynb
 demo_chimerax.cxc
 demo_pymol.pml
+
+# capstone data is part of the deliverable
+!capstone-egfr-screen/data/
+!capstone-egfr-screen/data/**
