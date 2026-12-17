@@ -1,0 +1,17 @@
+# Python 3.11 required - dm-tree 0.1.8 has no wheel for 3.13
+#
+# Prediction (step 04, 05) - needs a GPU
+boltz==2.0.3
+
+# Chemistry and structure handling
+rdkit==2024.3.5
+biopython==1.84
+
+# Data and figures
+numpy==1.26.4
+pandas==2.2.2
+matplotlib==3.8.4
+requests==2.32.3
+
+# Optional: per-compound pose renders (step 14)
+# pymol-open-source==3.0.0
