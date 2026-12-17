@@ -61,3 +61,8 @@ The tumours are sample-matched across all three layers; the normal comparators a
 - **Very small mutation p-values.** KRAS and TP53 enrichment p-values underflow; they were floored at 1e-300 before taking -log10.
 - **Tissue composition.** Several top-ranked down-regulated genes (CEL, CPA1, PRSS1, PLA2G1B) are acinar enzymes; their drop mainly reflects normal pancreas in the comparator samples. This is discussed in the report rather than corrected.
 - **Export scope.** `targets_pdac.csv` contains every ranked gene, not only the top 15.
+
+## Capstone — Finding EGFR binders in silico
+
+A compound screen against the EGFR kinase domain, anchored on
+erlotinib. See [`capstone-egfr-screen/`](capstone-egfr-screen/).
